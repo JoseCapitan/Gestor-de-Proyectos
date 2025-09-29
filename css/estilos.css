@@ -1,0 +1,28 @@
+/* Fondo general de la página */
+body {
+    background-color: #adb5bd; 
+}
+
+/* Apariencia de las tablas y tarjetas */
+.table,
+.card {
+    background-color: #dee2e6;  
+    border: 1px solid #adb5bd;  
+}
+
+/* Color al pasar el ratón por las filas de una tabla */ 
+.table.table-hover tbody tr:hover {
+    background-color: #d3d9df;
+}
+
+/* Estilo del fondo del dashboard con imagen */
+.dashboard-fondo {
+    background-image: url('../img/bienvenida.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 3rem;
+    border-radius: 1rem;
+    color: white;
+}
